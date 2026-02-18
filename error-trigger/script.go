@@ -24,6 +24,7 @@ func main() {
 
 	defer sentry.Recover()
 
-	var p *int
-	_ = *p // nil pointer dereference
+	var value int = 42
+	var p *int = &value
+	_ = *p // pointer is now properly initialized
 }
