@@ -24,6 +24,6 @@ func main() {
 
 	defer sentry.Recover()
 
-	var p *int
-	_ = *p // nil pointer dereference
+	p := new(int)
+	_ = *p // safely dereference initialized pointer
 }
